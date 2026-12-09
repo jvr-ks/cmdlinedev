@@ -1,0 +1,112 @@
+﻿Akka Typed,100,[scL]\akkatyped,dopusrt#[dopus2_hidden],++!opensession!#akkatyped,Firefox#https://developer.lightbend.com/guides/akka-quickstart-scala/,curl#[scsRest](AkkatypedQuick)
+allfilesBetter native,200,[sc]\allfilesBetter,_,_,_,_
+Asgm (Web),300,[sjs],dopusrt#[dopus2]/asgm,!opensession!#asgm
+Autostart-folder system,400,,dopusrt#[acm]#[Startup2 german]
+Autostart-folder user,500,,dopusrt#[acm]#[Startup1 german]
+betterfiles,600,[scL]\,dopus,!opensession!#testarea,Swriter#[odt]\betterfiles.odt,cmdlineK++++#test_curl_open_sbt_console.bat
+Cats,700,[scL]\cats,dopus,!opensession!#cats,FireFox#http://eed3si9n.com/herding-cats/sbt.html,curl#[scsRest](Cats)
+Cats_Effect_fs2chat,800,[sccecli],dopusrt#/acmd Go [...] DUALPATH [fs2chat],curl#[scsRest](Catseffect_consoleQuick),++!opensession!#fs2chat
+Cats_Effect_http4s quickstart,900,[sc]\http4s\quickstart,dopusrt#/acmd Go [...] NEWTAB OPENINRIGHT DUALPATH [sccecli],curl#[scsRest](Catseffect_http4s_userguide),++!opensession!#http4s,firefox#§_____url.txt§
+Cats_Effect_Test,1000,[catseffect-test],dopus#[catseffect-test],FireFox#https://github.com/typelevel/cats-effect-testing
+ClientServerLoader,1100,[ahk]\clientserverloader,dopusrt#[dopus2_hidden],!opensession!#clientserverloader
+Creativescala WSL,1200,[scL]\creativescala,WSL64
+Creativescala WSLROOT,1300,[scL]\creativescala,WSL64ROOT
+Dirsaver,1400,[sc]\dirsaver,dopusrt#[dopus2_hidden],!opensession!#dirsaver
+dottylatest Test WSL,1500,/mnt/c/,WSL64#{text}printenv 
+eMail me,1600,,email#[email1]
+Findreplace2,1700,[sc]\findreplace2,dopusrt#[dopus2_hidden],!opensession!#findreplace2
+Haskell WSL,1800,[wksp]\haskell,curl#[scsRest](Haskell_$WSL$),++++dopusrt#/acmd Go [...] DUALPATH [...]\,++!opensession!#haskell
+Haskell,1900,[wksp]\haskell,dopusrt#/acmd Go [...] DUALPATH [...]\,firefox#§_____url.txt§,++++!opensession!#haskell,++++curl#[scsRest](Haskell)
+Heartbeat,2000,[ahk]\heartbeat,dopusrt#[dopus2_hidden],!opensession!#heartbeat
+HKB_Convert,2100,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#hkb
+httpsclient,2200,[scL]\http4s\httpsclient,dopus,!opensession!#http4s,curl#[scsRest](httpsclient)
+Jvrde (sjs),2300,[sjs]\jvrde,dopus,!opensession!#jvrde-scalajs
+Jvrde (xit),2400,[xit],dopusrt#/acmd Go [...] DUALPATH [xit],!opensession!#xitrum
+LOCAL_SERVER,2500,[local_server],dopusrt#/acmd Go [...] DUALPATH [local_server],!opensession!#LOCAL_SERVER,firefox#§_____url.txt§
+PHP,2600,[wksp]\_php,dopusrt#/acmd Go [...] NEWTAB OPENINRIGHT DUALPATH 
+Playlist (Web),2700,[sjs]\playlist,dopusrt#[dopus2_hidden],!opensession!#playlist
+playWithPrimes,2800,[sc]\playWithPrimes,dopus,!opensession!#playwithprimes,curl#[scsRest](playWithPrimes)
+Pricecompare,2900,[pricecp]\,dopusrt#[dopus2_hidden],!opensession!#pricecompare
+Pricecompare_loader,3000,[ahk]\pricecompare_loader,dopusrt#[dopus2_hidden],!opensession!#pricecompare_loader
+Pricecompare_native,3100,[sc]\pricecompare_native,dopusrt#[dopus2_hidden],!opensession!#pricecompare_native
+Robo,3200,[jvrwrk]\_bat\robo,dopus,!opensession!#robo
+Scala-CLI first,3300,[sccli]\first,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#scala-cli-first,firefox#https://scala-cli.virtuslab.org/,odt#[sccli]\first\chatGPT_scala_CLI_first.odt
+Scala-js_1.0,3400,[jvrwrk]\___workspaces\____scalajs10,firefox#§_____url.txt§,dopusrt#[dopus2],!opensession!#scalajs10
+scalafxAsScript,3500,[sc]\scalafxAsScript,dopusrt#[dopus2_hidden],!opensession!#scalafxAsScript
+Servercheck,3600,[ahk]\servercheck,dopusrt#[dopus2_hidden],!opensession!#servercheck
+Simpedde,3700,[simpedde],dopusrt#/acmd Go [...] DUALPATH [simpedde],!opensession!#simpedde
+Skatstube,3800,[ahk]\skatstube,dopusrt#[dopus2_hidden],!opensession!#skatstube
+Slick,3900,[scL]\slick,dopusrt#[dopus2]/slick,++!opensession!#slick,Foxit#[scL]\slick\essential-slick-3.pdf
+Suspend,4000,[ahk]\Suspend,dopusrt#[dopus2_hidden],!opensession!#Suspend
+Systemcheck,4100,[ahk]\systemcheck,dopusrt#[dopus2_hidden],!opensession!#systemcheck
+Textdictator (Web),4200,[sjs]\textdictator,dopus,!opensession!#textdictator
+Threejs,4300,[sjs]\threejs,dopusrt#[dopus2_hidden],!opensession!#threejs,Firefox#https://threejs.org/docs/index.html°manual/en/introduction/Creating-a-scene
+WSL,4400,[scL]\,WSL64#amm3~1,dopus,!opensession!#testarea
+Ahkroot,4500,[ahk]\,dopusrt#[dopus2_hidden],!opensession!#ahkroot,_,_
+Scala3 consoleQuick,4600,[scL]\scala3,dopus,!opensession!#scala3,Firefox#https://docs.scala-lang.org/scala3/new-in-scala3.html,curl#[scsRest](Scala3_Learn)
+Codetester,4700,[ahk]\codetester,dopusrt#[dopus2_hidden],!opensession!#codetester,++!externalApp!#[...]\codetester.ahk,_
+lang2,4800,[ahk]\lang2,dopusrt#[dopus2],!opensession!#lang2,!externalApp!#[...]\winHttpRequest_test.ahk,_
+Creativescala,4900,[scL]\creativescala,dopus,!opensession!#creativescala,Foxit#[DOC]\creative-scala.pdf,curl#[scsRest](Scala3_creativescala)
+dispatch,5000,[scL]\dispatch,dopus,!opensession!#zzz_dispatch
+SuperClicker,5100,[ahk]\superclicker,dopusrt#/acmd Go [...]  DUALPATH [...]\hidden,!opensession!#superclicker
+Dottylatest,5200,[ahk]\dottylatest,dopusrt#[dopus2_hidden],!opensession!#dottylatest
+UnicodeTable,5300,[ahk]\UnicodeTable,dopusrt#[dopus2_hidden],!opensession!#UnicodeTable,++!externalApp!#[...]\UnicodeTable.ahk,_
+Simpletools AutoHotkey v2 Help,5400,[ahk]\simpletools,dopusrt#[dopus2_hidden],!opensession!#simpletools,!externalApp!#[...]\AutohotkeyHelp2.ahk,_
+dottylatest WSLROOT,5500,/mnt/c/,WSL64ROOT#{text}cd /mnt/c/___x2_wrk/_autohotkey/dottylatest~1#[E]~1#{text}./dottylatest_Java.sh~1#[E]~1#{text}source /etc/profile.d/dottylatest.sh~1#[E]~1
+pwEnterService,5600,[ahk]\pwEnterService,dopusrt#/acmd Go [...] OPENINLEFT DUALPATH [ahk]\pwEnterService,!opensession!#pwEnterService,!externalApp!#[...]\pwEnterService.ahk,_
+chunkCopy,5700,[ahk]\chunkCopy,dopusrt#[dopus2_hidden],!opensession!#chunkCopy,!externalApp!#[...]\chunkCopy.ahk,_
+Startdelayed,5800,[ahk]\startdelayed,dopusrt#[dopus2_hidden],!opensession!#startdelayed,++!externalApp!#[...]\startdelayed editmode
+HealTaskbarRows,5900,[ahk]\healtaskbarrows,dopusrt#[dopus2_hidden],!opensession!#healtaskbarrows
+Titleliner,6000,[ahk]\titleliner,dopusrt#[dopus2_hidden],!opensession!#titleliner
+Skunk,6100,[sc]\skunk,dopusrt#/acmd Go [...] DUALPATH [...]\_git_scr,++!externalApp!#psqlStart.bat,!opensession!#skunk,_
+Functional,6200,[scL]\__FUNCTIONAL,dopusrt#/acmd Go [...] DUALPATH [...]\_youtube,!opensession!#__FUNCTIONAL,++!externalApp!#test_curl_open.bat,_
+Clickandsleep (!q),6300,[ahk]\clickandsleep,dopusrt#[dopus2_hidden],!opensession!#clickandsleep
+Docker,6400,[docker_learn],dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#docker,++!externalApp!#%comspec% /c .\webmin_integration\___run.bat,_
+Clipboardresize (+#z),6500,[ahk]\clipboardresize,dopusrt#[dopus2_hidden],!opensession!#clipboardresize
+Scala3 WSL,6600,[scL]\scala3,WSL64
+Selsca (!p),6700,[ahk]\selsca,dopusrt#[dopus2_hidden],!opensession!#selsca
+ff4s,6800,[scjs10]\ff4s,dopusrt#/acmd Go [...] DUALPATH [...]\ff4s\examples\src\main\scala\examples,!opensession!#ff4s,cmdC#[scjs10]\ff4s\_____url.bat,cmdC#[...]\ff4s\___run.bat
+Sepp,6900,C:\_sepp_cloud,dopusrt#/acmd Go [...]\var_opt\dmd DUALPATH [...],++!opensession!#jvr_de_dmd,+++++!externalApp!#%comspec% /c [...]\var_opt\dmd\_______CX31.bat,_
+Selja (!j),7000,[ahk]\selja,dopusrt#[dopus2_hidden],!opensession!#selja
+Cats_Effect_consoleQuick,7100,[sccecli],dopusrt#/acmd Go [...] NEWTAB OPENINRIGHT DUALPATH [...],curl#[scsRest](Catseffect_consoleQuick_$WT$),+++++!opensession!#catseffect1_200,+++firefox#§_____url.txt§
+Scala-nt_first-linux,7200,[scn]\first-linux,dopusrt#/acmd Go [...] DUALPATH [...]\src\main\scala,!opensession!#first-linux,firefox#https://scala-native.org/en/stable/,odt#[scN]chatGPT_scala_nativ.odt
+Scala-nt_Catsef-linux-first,7300,[scn]\first-catsef-linux,dopusrt#/acmd Go [...] DUALPATH [...]\src\main\scala,!opensession!#first-catsef-linux,firefox#https://scala-native.org/en/stable/,odt#[scN]\chatGPT_scala_nativ.odt
+Scala-nt_Vivi-linux,7400,[scn]\vivi-linux,dopusrt#/acmd Go [...] DUALPATH [...]\src\main\scala,!opensession!#vivi-linux,firefox#https://scala-native.org/en/stable/,odt#[scN]\chatGPT_scala_nativ.odt
+Scala-nt_Vivi-windows-dynamic,7500,[scn]\vivi-windows-dynamic,dopusrt#/acmd Go [...] DUALPATH [...]\src\main\scala,!opensession!#vivi-windows-dynamic,firefox#https://scala-native.org/en/stable/,odt#[scN]\chatGPT_scala_nativ.odt
+Scala-nt_Vivi-windows-static,7600,[scn]\vivi-windows-static,dopusrt#/acmd Go [...] DUALPATH [...]\src\main\scala,!opensession!#vivi-windows-static,firefox#https://scala-native.org/en/stable/,odt#[scN]\chatGPT_scala_nativ.odt
+Laminar-test1,7700,[scjs10]\_laminar\test1,dopusrt#/acmd Go [...] DUALPATH [...],++++!opensession!#laminar_test1,cmdC#[scjs10]\_laminar\test1\_____url.bat,++!externalApp!#%comspec% /c [...]\___run.bat
+Scala-CLI genIndex,7800,[sccli]\genIndex,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#scala-cli-genIndex,cmdC#_____url.bat,!externalApp!#_genIndex_APK_Index_only.bat
+Scala-CLI genIndextab10,7900,[sccli]\genIndextab10,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#scala-cli-genIndextab10,cmdC#_____url.bat,!externalApp!#_genIndex_APK_Index_only.bat
+Scala-CLI toolkit_test,8000,[sccli]\toolkit_test,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#scala-cli-toolkit_test,cmdC#_____url.bat,!externalApp!#___terminalREPL.bat
+Scala-CLI version_inc,8100,[sccli]\version_inc,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#scala-cli-version_inc,cmdC#_____url.bat,!externalApp!#_version_inc.bat
+allfilesBetter,8200,[sc]\allfilesBetter,dopus,!opensession!#allfilesBetter,odt#[odt]\betterfiles.odt,_
+Scala-http4s_devserver,8300,[sc]\http4s\http4s_devserver,dopus,nppp#[memo]\http4s_devserver,firefox#http4s.org/v0.23/docs/quickstart.html,_
+Scala-http4s,8400,[sc]\http4s\quickstart,dopus,nppp#[memo]\http4s_quickstart,cmdC#_____url.bat,_
+Scala-nt_Catsef-REPL-first,8500,[scn]\first-catsef-REPL,dopusrt#/acmd Go [...] DUALPATH [...]\src\main\scala,!opensession!#first-catsef-REPL,firefox#https://scala-native.org/en/stable/,odt#[sccecli]\chatGPT.odt
+Ubuntu-touch,8600,C:\___jvr_work\___android\__Ubutu-touch,dopusrt#/acmd Go [...] DUALPATH [...]\,!opensession!#ubuntu-touch,cmdC#_____url.bat,_
+Jvrde,8700,[jvrde],dopusrt#/acmd Go [...] DUALPATH D:\_jvr_de_from_server,!opensession!#jvrde,_,_
+calico,8800,[scjs10]\calico,dopusrt#/acmd Go [...] DUALPATH [...]\_git_scr,!opensession!#calico,++firefox#§_____url.txt§,++!externalApp!#%comspec% /c [...]\hello-world\___build_run.bat
+Loader,8900,[ahk]\loader,dopusrt#[dopus2_hidden],!opensession!#loader
+Simpletoolsextern,9000,[ahk]\simpletools,dopusrt#[dopus2_hidden],!opensession!#simpletoolsextern,_,_
+Decompile,9100,[scn]\decompile,dopusrt#/acmd Go [...] DUALPATH [...]\,!opensession!#decompile
+Scala-CLI Lanterna,9200,[sccli]\Lanterna,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#Lanterna,cmdC#_____url.bat,!externalApp!#_____loopMake26.bat
+Scala-CLI Snippets,9300,[sccli]\a_snippets,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#scalacli-Snippets,cmdC#_____url.bat,!externalApp!#_____loopMake26.bat
+Cats_Effect_Cli,9400,[sccecli],dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#catseffect-cli,cmdC#_____url.bat,_
+Cmdlinedev (!c),9500,[ahk]\cmdlinedev,dopusrt#[dopus2_hidden],!opensession!#cmdlinedev,_,_
+sbt_console_select (!t),9600,[ahk]\sbt_console_select,dopusrt#/acmd Go [...] DUALPATH [jvrwrkspcesn],!opensession!#sbt_console_select,_,+++cmdC#_____url.bat
+errorlogOvv,9700,[sccecli]\errorlogOvv,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#errorlogOvv
+ViviCE,9800,[sccecli]\viviCE,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#viviCE,cmdC#_____urlDefault.bat,_
+Aottext,9900,[ahk]\aottext,dopusrt#[dopus2_hidden],!opensession!#aottext,++!externalApp!#[...]\_aottextRUN.bat,_
+Simpletoolsintern,10000,[ahk]\simpletoolsintern,dopusrt#[dopus2_hidden],!opensession!#simpletoolsintern,_,_
+Vivi-windows-JVM,10100,[sc]\vivi-windows-JVM,dopusrt#/acmd Go [...] DUALPATH [...]\src\main\scala,!opensession!#vivi-windows-JVM,firefox#https://www.scala-lang.org/,odt#C:\___jvr_work\___workspaces\___DOC\chatGPT_vivi-windows-JVM.odt
+Updater,10200,[ahk]\updater,dopusrt#/acmd Go [...] DUALPATH [ahk]\updater\_hidden\_test,!opensession!#updater
+ScalaCLI_native,10300,[wksp]\____scalaCLI_native,dopusrt#/acmd Go [...] DUALPATH [...]\,!opensession!#scala_cli_nativ,_,_
+Cats_Effect_Cli_Snippets,10400,[sccecli]\a_snippets,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#catseffect-cliSnip,cmdC#_____url.bat,curl#[scsrest](CE-cli_snippets_CLI_$WT$)
+Jvr_de_DMD,10500,C:\_jvr_de,dopusrt#/acmd Go [...]\var_opt\dmd DUALPATH [...],!opensession!#jvr_de_dmd,cmdC#\_______CX33.bat,_
+ViviAHK,10600,[AHK]\vivi,dopusrt#/acmd Go [...] DUALPATH [...]\test,!opensession!#vivi_ahk,_,_
+aaaActionLoop,10700,[jvrwrksp]\___aaaActionLoop,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#aaaActionLoop,_,_
+CaptureAHK,10800,[ahk]\capture,dopusrt#/acmd Go [...] DUALPATH [...],!opensession!#capture,_,_
+kontaktSupporter,10900,[ahk]\kontaktsupporter,dopusrt#[dopus2_hidden],!opensession!#kontaktsupporter,!externalApp!#[...]\kontaktsupporter.ahk
+ClickandsendAHK1,11000,[ahk]\clickandsend,dopusrt#/acmd Go [...] DUALPATH [ahk]\capture,!opensession!#clickandsend,!opensession!#clickands_capture,odt#[ahk]\clickandsend\help\cashelp.odt
+ClickandsendAHK,11100,[ahk]\clickandsend,dopusrt#/acmd Go [...] DUALPATH [ahk]\capture,!opensession!#clickandsend
+Memo,11200,C:\jvr_shared\_memo,dopusrt#/acmd Go C:\___jvr_work\___workspaces\1 DUALPATH [...],!opensession!#memo,_
